@@ -1,0 +1,12 @@
+.developer-contacts {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    max-width: 400px;
+    font-family: Arial, sans-serif;
+}
+
+.developer-contacts h3 {
+    margin-top: 0;
+}

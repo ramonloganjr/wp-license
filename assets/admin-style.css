@@ -1,0 +1,236 @@
+/* ==========================================================================
+   Admin Dashboard Styles — Dev & License Status Plugin
+   Enterprise-grade design system
+   ========================================================================== */
+
+/* Admin menu item text color */
+#adminmenu .toplevel_page_developer-contacts .wp-menu-name {
+    color: #ffffff !important;
+}
+
+/* Base typography */
+body,
+.wrap {
+    font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+
+/* Page title */
+.wrap > h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1d2327;
+    margin-bottom: 4px;
+}
+
+/* Container — centered, max-width 640px for compact enterprise look */
+.dev-license-container {
+    max-width: 640px;
+    margin: 20px 0;
+    padding: 0;
+}
+
+/* ---------- Brand Header ---------- */
+.dev-license-brand-header-wrap {
+    background: #0a0a0a;
+    border-radius: 10px 10px 0 0;
+    padding: 0;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.dev-license-brand-header {
+    width: 100%;
+    max-height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    padding: 16px 24px;
+    box-sizing: border-box;
+}
+
+/* ---------- Card base ---------- */
+.dev-license-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 20px 24px;
+}
+
+.dev-license-card:last-of-type {
+    border-radius: 0 0 10px 10px;
+}
+
+.dev-license-card + .dev-license-card {
+    border-top: none;
+}
+
+/* ---------- CTA section (also a card) ---------- */
+.dev-license-cta {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: none;
+    padding: 20px 24px;
+}
+
+/* Section headings */
+.dev-license-cta h3,
+.dev-license-card h3 {
+    margin: 0 0 14px 0;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+}
+
+/* ---------- CTA items ---------- */
+.dev-license-cta-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.dev-license-cta-items a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    transition: color 0.15s ease;
+}
+
+.dev-license-cta-items a:hover {
+    color: #6366f1;
+}
+
+.dev-license-cta-items a .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    line-height: 16px;
+    color: #94a3b8;
+    transition: color 0.15s ease;
+}
+
+.dev-license-cta-items a:hover .dashicons {
+    color: #6366f1;
+}
+
+/* ---------- Client info fields ---------- */
+.dev-license-card p {
+    margin: 0 0 12px 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.dev-license-card p:last-child {
+    margin-bottom: 0;
+}
+
+.dev-license-card p strong {
+    color: #1e293b;
+    font-weight: 600;
+    display: inline-block;
+    min-width: 100px;
+}
+
+/* License key — monospaced pill */
+.dev-license-card code {
+    font-family: "SF Mono", "Cascadia Code", "Fira Code", Consolas, monospace;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #475569;
+    word-break: break-all;
+    letter-spacing: 0.02em;
+}
+
+/* ---------- Uninstall warning ---------- */
+.dev-license-uninstall-warning {
+    margin: 16px 0 0 0;
+    padding: 10px 16px;
+    font-size: 12px;
+    color: #94a3b8;
+    font-style: normal;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    line-height: 1.5;
+}
+
+.dev-license-uninstall-warning::before {
+    content: "\26A0\FE0F";
+    margin-right: 6px;
+}
+
+/* ==========================================================================
+   Responsive — Tablet (max-width: 782px)
+   ========================================================================== */
+@media (max-width: 782px) {
+    .dev-license-container {
+        max-width: 100%;
+        margin: 12px 0;
+    }
+
+    .dev-license-cta-items {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .dev-license-card,
+    .dev-license-cta {
+        padding: 16px 18px;
+    }
+
+    .dev-license-brand-header {
+        max-height: 100px;
+        padding: 12px 18px;
+    }
+}
+
+/* ==========================================================================
+   Responsive — Mobile (max-width: 480px)
+   ========================================================================== */
+@media (max-width: 480px) {
+    .dev-license-cta h3,
+    .dev-license-card h3 {
+        font-size: 10px;
+    }
+
+    .dev-license-card,
+    .dev-license-cta {
+        padding: 14px;
+    }
+
+    .dev-license-cta-items a {
+        font-size: 12px;
+    }
+
+    .dev-license-card p {
+        font-size: 12px;
+    }
+
+    .dev-license-card p strong {
+        min-width: auto;
+        display: block;
+        margin-bottom: 2px;
+    }
+
+    .dev-license-card code {
+        font-size: 11px;
+    }
+
+    .dev-license-uninstall-warning {
+        font-size: 11px;
+    }
+
+    .dev-license-brand-header {
+        max-height: 80px;
+        padding: 10px 14px;
+    }
+}

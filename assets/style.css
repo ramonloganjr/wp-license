@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Frontend Shortcode Styles — Dev & License Status Plugin
+   All styles scoped under .developer-contacts
+   ========================================================================== */
+
+.developer-contacts {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0;
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+/* Brand header wrapper — matches card width */
+.developer-contacts .dev-license-brand-header-wrap {
+    background: #000000;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 0;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+/* Brand header image — responsive */
+.developer-contacts .dev-license-brand-header {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Card base */
+.developer-contacts .dev-license-card {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+/* CTA section */
+.developer-contacts .dev-license-cta {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.developer-contacts .dev-license-cta h3,
+.developer-contacts .dev-license-card h3 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* CTA items — flex layout for dashicon + text */
+.developer-contacts .dev-license-cta-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.developer-contacts .dev-license-cta-items a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #0073aa;
+    font-size: 15px;
+    line-height: 1.5;
+    transition: color 0.2s ease;
+}
+
+.developer-contacts .dev-license-cta-items a:hover {
+    color: #005177;
+}
+
+.developer-contacts .dev-license-cta-items a .dashicons {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+}
+
+/* License key — monospaced */
+.developer-contacts .dev-license-card code {
+    font-family: monospace;
+    background: #f0f0f1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+    word-break: break-all;
+}
+
+.developer-contacts .dev-license-card p {
+    margin: 10px 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Uninstall warning */
+.developer-contacts .dev-license-uninstall-warning {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #888;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   Responsive — Tablet (max-width: 782px)
+   ========================================================================== */
+@media (max-width: 782px) {
+    .developer-contacts {
+        padding: 0 12px;
+    }
+
+    .developer-contacts .dev-license-cta-items {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .developer-contacts .dev-license-card,
+    .developer-contacts .dev-license-cta {
+        padding: 18px;
+    }
+}
+
+/* ==========================================================================
+   Responsive — Mobile (max-width: 480px)
+   ========================================================================== */
+@media (max-width: 480px) {
+    .developer-contacts {
+        padding: 0 8px;
+    }
+
+    .developer-contacts .dev-license-cta h3,
+    .developer-contacts .dev-license-card h3 {
+        font-size: 15px;
+    }
+
+    .developer-contacts .dev-license-card,
+    .developer-contacts .dev-license-cta {
+        padding: 14px;
+    }
+
+    .developer-contacts .dev-license-cta-items a {
+        font-size: 13px;
+    }
+
+    .developer-contacts .dev-license-card p {
+        font-size: 13px;
+    }
+
+    .developer-contacts .dev-license-card code {
+        font-size: 12px;
+    }
+
+    .developer-contacts .dev-license-uninstall-warning {
+        font-size: 12px;
+    }
+}
